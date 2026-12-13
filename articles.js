@@ -10,6 +10,42 @@
 
 const articles = [
   {
+    id: "sarawak-2026-dap-seats-en",
+    title: "More Seats, Smaller Base: What Sarawak 2026 Really Says About DAP",
+    summary: "DAP won 3 seats instead of 2, but GPS's share of the vote in DAP's 14 seats jumped from 44.5% to 59.4%. Nine charts on Kuching, Sibu and the voters who stayed home.",
+    date: "2026-12-13",
+    dateDisplay: "13 Dec 2026",
+    lang: "EN",
+    category: "Electoral Politics",
+    topic: "Sarawak · DAP",
+    url: "articles/sarawak-2026-dap-seats.html",
+    featured: true
+  },
+  {
+    id: "sarawak-2026-dap-seats-zh",
+    title: "席位多了，基本盘却小了：2026砂拉越州选对DAP真正意味着什么",
+    summary: "DAP从2席增至3席，但在DAP竞选的14个选区，GPS得票率从44.5%升至59.4%。九张图看古晋、诗巫和没去投票的新选民。",
+    date: "2026-12-13",
+    dateDisplay: "13 Dec 2026",
+    lang: "中文",
+    category: "Electoral Politics",
+    topic: "砂拉越 · DAP",
+    url: "articles/sarawak-2026-dap-seats-zh.html",
+    featured: false
+  },
+  {
+    id: "sarawak-2026-dap-seats-bm",
+    title: "Lebih Kerusi, Asas Lebih Kecil: Apa Sebenarnya Makna PRN Sarawak 2026 bagi DAP",
+    summary: "DAP menang 3 kerusi berbanding 2, tetapi undi GPS di 14 kerusi DAP melonjak daripada 44.5% kepada 59.4%. Sembilan carta tentang Kuching, Sibu dan pengundi yang tidak keluar mengundi.",
+    date: "2026-12-13",
+    dateDisplay: "13 Dec 2026",
+    lang: "BM",
+    category: "Electoral Politics",
+    topic: "Sarawak · DAP",
+    url: "articles/sarawak-2026-dap-seats-bm.html",
+    featured: false
+  },
+  {
     id: "johor-new-voters-en",
     title: "New Voters, Old Divides: Malaysia Added Millions of Voters. Did They Turn Up?",
     summary: "Johor's voter list grew 43%, yet fewer people voted. Seven charts on what Undi18 really changed.",
@@ -19,7 +55,7 @@ const articles = [
     category: "Electoral Politics",
     topic: "Johor · Undi18",
     url: "articles/johor-new-voters.html",
-    featured: true
+    featured: false
   },
   {
     id: "johor-new-voters-zh",
