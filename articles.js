@@ -10,6 +10,42 @@
 
 const articles = [
   {
+    id: "johor-new-voters-en",
+    title: "New Voters, Old Divides: Malaysia Added Millions of Voters. Did They Turn Up?",
+    summary: "Johor's voter list grew 43%, yet fewer people voted. Seven charts on what Undi18 really changed.",
+    date: "2026-12-13",
+    dateDisplay: "13 Dec 2026",
+    lang: "EN",
+    category: "Electoral Politics",
+    topic: "Johor · Undi18",
+    url: "articles/johor-new-voters.html",
+    featured: true
+  },
+  {
+    id: "johor-new-voters-zh",
+    title: "新选民，旧分野：大马选民册多了数百万人，他们去投票了吗？",
+    summary: "柔佛选民册增长43%，投票的人却更少了。七张图看懂18岁投票真正改变了什么。",
+    date: "2026-12-13",
+    dateDisplay: "13 Dec 2026",
+    lang: "中文",
+    category: "Electoral Politics",
+    topic: "柔佛 · 18岁投票",
+    url: "articles/johor-new-voters-zh.html",
+    featured: false
+  },
+  {
+    id: "johor-new-voters-bm",
+    title: "Pengundi Baharu, Jurang Lama: Berjuta-juta Nama Ditambah. Adakah Mereka Keluar Mengundi?",
+    summary: "Daftar pemilih Johor bertambah 43%, tetapi lebih sedikit yang mengundi. Tujuh carta tentang apa yang sebenarnya diubah oleh Undi18.",
+    date: "2026-12-13",
+    dateDisplay: "13 Dec 2026",
+    lang: "BM",
+    category: "Electoral Politics",
+    topic: "Johor · Undi18",
+    url: "articles/johor-new-voters-bm.html",
+    featured: false
+  },
+  {
     id: "johor-adun-sentiment-en",
     title: "Johor ADUN Performance: A Sentiment Study",
     summary: "Analyzing how Johor's state assemblymen are perceived across social media platforms.",
@@ -55,7 +91,7 @@ const articles = [
     category: "Sentiment Analysis",
     topic: "UMNO · N9",
     url: "articles/umno-ns-mb-sentiment.html",
-    featured: true
+    featured: false
   },
   {
     id: "umno-ns-crisis-zh",
