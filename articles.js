@@ -10,6 +10,42 @@
 
 const articles = [
   {
+    id: "sarawak-2026-majorities-en",
+    title: "Bigger Majorities, Same Vote Share: What Really Happened in Sarawak's Urban Seats",
+    summary: "GPS's majority in Pelawan went from 100 to 6,805 votes, yet DAP's combined share in three Sibu and Miri seats only moved from 29.0% to 28.8%. Three charts on what the third parties left behind.",
+    date: "2026-12-15",
+    dateDisplay: "15 Dec 2026",
+    lang: "EN",
+    category: "Electoral Politics",
+    topic: "Sarawak · Majorities",
+    url: "articles/sarawak-2026-majorities.html",
+    featured: true
+  },
+  {
+    id: "sarawak-2026-majorities-zh",
+    title: "多数票暴涨，得票率不变：砂拉越城市选区的选票重组",
+    summary: "柏拉旺GPS多数票从100票扩大到6,805票，行动党在三区的合计得票率却只从29.0%变为28.8%。三张图看第三党退出后的选票重组。",
+    date: "2026-12-15",
+    dateDisplay: "15 Dec 2026",
+    lang: "中文",
+    category: "Electoral Politics",
+    topic: "砂拉越 · 多数票",
+    url: "articles/sarawak-2026-majorities-zh.html",
+    featured: false
+  },
+  {
+    id: "sarawak-2026-majorities-bm",
+    title: "Majoriti Melonjak, Peratusan Undi Kekal: Apa Sebenarnya Berlaku di Kerusi Bandar Sarawak",
+    summary: "Majoriti GPS di Pelawan naik daripada 100 kepada 6,805 undi, tetapi peratusan undi DAP di tiga kerusi Sibu dan Miri hanya berubah daripada 29.0% kepada 28.8%. Tiga carta tentang undi yang ditinggalkan parti ketiga.",
+    date: "2026-12-15",
+    dateDisplay: "15 Dec 2026",
+    lang: "BM",
+    category: "Electoral Politics",
+    topic: "Sarawak · Majoriti",
+    url: "articles/sarawak-2026-majorities-bm.html",
+    featured: false
+  },
+  {
     id: "sarawak-2026-dap-seats-en",
     title: "More Seats, Smaller Base: What Sarawak 2026 Really Says About DAP",
     summary: "DAP won 3 seats instead of 2, but GPS's share of the vote in DAP's 14 seats jumped from 44.5% to 59.4%. Nine charts on Kuching, Sibu and the voters who stayed home.",
@@ -19,7 +55,7 @@ const articles = [
     category: "Electoral Politics",
     topic: "Sarawak · DAP",
     url: "articles/sarawak-2026-dap-seats.html",
-    featured: true
+    featured: false
   },
   {
     id: "sarawak-2026-dap-seats-zh",
