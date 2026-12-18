@@ -10,6 +10,42 @@
 
 const articles = [
   {
+    id: "mysiren-early-warning-en",
+    title: "MySiren Works. Who Presses the Button? A Warning Only Saves Lives If It Leads to Action",
+    summary: "MySiren passed its nationwide test on 29 November. Two days later, flash floods hit Shah Alam and Klang and no alert went out. The phone system is ready; the rules on who sends an alert, when, and what people should do next are still catching up. This piece looks at the RM235 million cost, the landslide warning gap raised in Parliament, what Singapore, Japan, China and South Korea have learned, and the questions Parliament can ask.",
+    date: "2026-12-21",
+    dateDisplay: "21 Dec 2026",
+    lang: "EN",
+    category: "Governance",
+    topic: "Governance · Disaster warning",
+    url: "articles/mysiren-early-warning.html",
+    featured: false
+  },
+  {
+    id: "mysiren-early-warning-zh",
+    title: "MySiren响了，然后呢？预警要救命，靠的是警报之后的行动",
+    summary: "11月29日，MySiren全国测试成功。两天后，沙亚南和巴生发生闪电水灾，手机却没有响。系统已经准备好，但谁有权发警报、什么情况下发、民众收到后该做什么，这些制度安排还在追赶。本文从2.35亿令吉的成本、国会揭示的山体滑坡预警缺口，以及新加坡、日本、中国和韩国的经验，谈MySiren接下来该补上哪些环节。",
+    date: "2026-12-21",
+    dateDisplay: "21 Dec 2026",
+    lang: "中文",
+    category: "Governance",
+    topic: "治理 · 灾害预警",
+    url: "articles/mysiren-early-warning-zh.html",
+    featured: false
+  },
+  {
+    id: "mysiren-early-warning-bm",
+    title: "MySiren Sudah Berbunyi. Siapa Tekan Butang? Amaran Hanya Selamatkan Nyawa Jika Diikuti Tindakan",
+    summary: "Ujian MySiren seluruh negara berjaya pada 29 November. Dua hari kemudian, banjir kilat melanda Shah Alam dan Klang, tetapi tiada amaran dihantar. Sistem telefon sudah sedia; peraturan tentang siapa menghantar amaran, bila, dan apa rakyat patut buat masih dikejar. Tulisan ini melihat kos RM235 juta, jurang amaran tanah runtuh yang dibangkitkan di Parlimen, pengalaman Singapura, Jepun, China dan Korea Selatan, serta soalan yang boleh ditanya Parlimen.",
+    date: "2026-12-21",
+    dateDisplay: "21 Dec 2026",
+    lang: "BM",
+    category: "Governance",
+    topic: "Tadbir urus · Amaran bencana",
+    url: "articles/mysiren-early-warning-bm.html",
+    featured: false
+  },
+  {
     id: "bank-outages-digital-resilience-en",
     title: "When the Bank App Goes Down: Malaysia's Payment Outages and What Parliament Should Ask Next",
     summary: "E-payments are now as basic as water and electricity, so a bank outage can stop a whole street of businesses. This piece traces what Malaysia has done since 2024, from a question in Parliament to Bank Negara's fines and new rules, compares it with Singapore, Australia, the UK, India and the EU, and sets out eight questions for Parliament.",
