@@ -10,6 +10,42 @@
 
 const articles = [
   {
+    id: "bank-outages-digital-resilience-en",
+    title: "When the Bank App Goes Down: Malaysia's Payment Outages and What Parliament Should Ask Next",
+    summary: "E-payments are now as basic as water and electricity, so a bank outage can stop a whole street of businesses. This piece traces what Malaysia has done since 2024, from a question in Parliament to Bank Negara's fines and new rules, compares it with Singapore, Australia, the UK, India and the EU, and sets out eight questions for Parliament.",
+    date: "2026-12-18",
+    dateDisplay: "18 Dec 2026",
+    lang: "EN",
+    category: "Governance",
+    topic: "Governance · Digital payments",
+    url: "articles/bank-outages-digital-resilience.html",
+    featured: false
+  },
+  {
+    id: "bank-outages-digital-resilience-zh",
+    title: "当电子支付成为社会基础设施：马来西亚如何应对频繁的银行系统宕机？",
+    summary: "一次银行系统宕机，今天影响的不只是查余额，而是商家能不能做生意。从2024年国会质询、国家银行罚款，到新加坡、澳洲、英国、印度和欧盟的做法，本文整理各国怎样回应金融服务中断，并提出国会接下来应该追问的八个问题。",
+    date: "2026-12-18",
+    dateDisplay: "18 Dec 2026",
+    lang: "中文",
+    category: "Governance",
+    topic: "治理 · 电子支付",
+    url: "articles/bank-outages-digital-resilience-zh.html",
+    featured: false
+  },
+  {
+    id: "bank-outages-digital-resilience-bm",
+    title: "Apabila Sistem Bank Tergendala: Pembayaran Elektronik Sebagai Infrastruktur Awam dan Soalan Seterusnya untuk Parlimen",
+    summary: "Gangguan sistem bank hari ini bukan sekadar tidak boleh semak baki, tetapi boleh menghentikan perniagaan. Artikel ini menjejak tindakan Malaysia sejak 2024, daripada soalan di Dewan Rakyat hingga penalti dan peraturan baharu BNM, membandingkannya dengan Singapura, Australia, UK, India dan EU, serta mencadangkan lapan soalan untuk Parlimen.",
+    date: "2026-12-18",
+    dateDisplay: "18 Dec 2026",
+    lang: "BM",
+    category: "Governance",
+    topic: "Tadbir urus · Pembayaran digital",
+    url: "articles/bank-outages-digital-resilience-bm.html",
+    featured: false
+  },
+  {
     id: "asean-haze-agreement-24-years-en",
     title: "24 Years of the ASEAN Haze Agreement: We Can See the Fires, So Why Is Action Still Late?",
     summary: "The 2026 haze put Serian in Sarawak under emergency and pushed about three in ten air readings nationwide into unhealthy levels. Hansard shows the problem is not spotting the fires but what happens after: replies, approvals and action run on no clock. This piece also compares Malaysia's and Singapore's legal routes and suggests how Parliament can follow up.",
