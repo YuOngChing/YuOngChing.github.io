@@ -10,6 +10,42 @@
 
 const articles = [
   {
+    id: "cooking-oil-subsidy-review-en",
+    title: "A RM2.50 Packet of Cooking Oil and a Review That Took Ten Years",
+    summary: "Cabinet decided almost a decade ago to cut the subsidised cooking oil quota from 60,000 to 45,000 tonnes a month, but set no deadline. Hansard from 2016 to 2026 shows what the government knew at each step, how it explained itself, and why a subsidy costing close to RM2 billion a year went so long without a proper review.",
+    date: "2026-12-18",
+    dateDisplay: "18 Dec 2026",
+    lang: "EN",
+    category: "Governance",
+    topic: "Governance · Cooking oil subsidy",
+    url: "articles/cooking-oil-subsidy-review.html",
+    featured: false
+  },
+  {
+    id: "cooking-oil-subsidy-review-zh",
+    title: "一包RM2.50的食油，十年未完成的改革",
+    summary: "内阁近十年前就定下把津贴食油配额从每月60,000吨降到45,000吨，却没有期限。翻查2016至2026年的国会记录，看政府在每个阶段知道什么、怎样解释，以及这笔每年近20亿令吉的津贴为何迟迟没有重新检讨。",
+    date: "2026-12-18",
+    dateDisplay: "18 Dec 2026",
+    lang: "中文",
+    category: "Governance",
+    topic: "治理 · 食油津贴",
+    url: "articles/cooking-oil-subsidy-review-zh.html",
+    featured: false
+  },
+  {
+    id: "cooking-oil-subsidy-review-bm",
+    title: "Minyak Masak Paket RM2.50 dan Semakan yang Tertangguh Sedekad",
+    summary: "Jemaah Menteri memutuskan hampir sedekad lalu untuk mengurangkan kuota minyak masak bersubsidi daripada 60,000 kepada 45,000 tan sebulan, tetapi tanpa tarikh sasaran. Hansard 2016 hingga 2026 menunjukkan apa yang kerajaan tahu pada setiap peringkat, bagaimana ia menjelaskan keputusannya, dan kenapa subsidi hampir RM2 bilion setahun ini lambat disemak.",
+    date: "2026-12-18",
+    dateDisplay: "18 Dec 2026",
+    lang: "BM",
+    category: "Governance",
+    topic: "Tadbir urus · Subsidi minyak masak",
+    url: "articles/cooking-oil-subsidy-review-bm.html",
+    featured: false
+  },
+  {
     id: "sarawak-2026-majorities-en",
     title: "Bigger Majorities, Same Vote Share: What Really Happened in Sarawak's Urban Seats",
     summary: "GPS's majority in Pelawan went from 100 to 6,805 votes, yet DAP's combined share in three Sibu and Miri seats only moved from 29.0% to 28.8%. Three charts on what the third parties left behind.",
