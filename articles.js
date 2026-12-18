@@ -10,6 +10,42 @@
 
 const articles = [
   {
+    id: "asean-haze-agreement-24-years-en",
+    title: "24 Years of the ASEAN Haze Agreement: We Can See the Fires, So Why Is Action Still Late?",
+    summary: "The 2026 haze put Serian in Sarawak under emergency and pushed about three in ten air readings nationwide into unhealthy levels. Hansard shows the problem is not spotting the fires but what happens after: replies, approvals and action run on no clock. This piece also compares Malaysia's and Singapore's legal routes and suggests how Parliament can follow up.",
+    date: "2026-12-18",
+    dateDisplay: "18 Dec 2026",
+    lang: "EN",
+    category: "Governance",
+    topic: "Governance · Transboundary haze",
+    url: "articles/asean-haze-agreement-24-years.html",
+    featured: false
+  },
+  {
+    id: "asean-haze-agreement-24-years-zh",
+    title: "东盟烟霾协议24年：看得见火点，为什么还来不及行动？",
+    summary: "2026年的烟霾让砂拉越Serian进入紧急状态，全国约三成空气读数不健康。翻查国会记录，问题不在卫星看不见火，而在发现火点之后，回应、批准和执行都没有时钟。本文也比较马来西亚和新加坡两条不同的法律路线，并提出国会可以怎样跟进。",
+    date: "2026-12-18",
+    dateDisplay: "18 Dec 2026",
+    lang: "中文",
+    category: "Governance",
+    topic: "治理 · 跨境烟霾",
+    url: "articles/asean-haze-agreement-24-years-zh.html",
+    featured: false
+  },
+  {
+    id: "asean-haze-agreement-24-years-bm",
+    title: "24 Tahun Perjanjian Jerebu ASEAN: Titik Panas Sudah Nampak, Kenapa Tindakan Masih Lambat?",
+    summary: "Jerebu 2026 menyebabkan darurat di Serian, Sarawak dan kira-kira tiga daripada sepuluh bacaan udara di seluruh negara tidak sihat. Hansard menunjukkan masalahnya bukan mengesan api, tetapi apa yang berlaku selepas itu: jawapan, kelulusan dan tindakan tiada had masa. Tulisan ini turut membandingkan laluan undang-undang Malaysia dan Singapura, serta mencadangkan langkah susulan Parlimen.",
+    date: "2026-12-18",
+    dateDisplay: "18 Dec 2026",
+    lang: "BM",
+    category: "Governance",
+    topic: "Tadbir urus · Jerebu rentas sempadan",
+    url: "articles/asean-haze-agreement-24-years-bm.html",
+    featured: false
+  },
+  {
     id: "cooking-oil-subsidy-review-en",
     title: "A RM2.50 Packet of Cooking Oil and a Review That Took Ten Years",
     summary: "Cabinet decided almost a decade ago to cut the subsidised cooking oil quota from 60,000 to 45,000 tonnes a month, but set no deadline. Hansard from 2016 to 2026 shows what the government knew at each step, how it explained itself, and why a subsidy costing close to RM2 billion a year went so long without a proper review.",
