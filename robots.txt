@@ -1,1 +1,4 @@
-yuongching.com
+User-agent: *
+Allow: /
+
+Sitemap: https://yuongching.com/sitemap.xml

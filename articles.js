@@ -2,6 +2,7 @@
 // yuongching.com — Article Registry
 // =============================================
 // To add a new article, copy one block and fill in the details.
+// Then run: node tools/build.mjs (updates the homepage list, sitemap and language tags)
 // Languages: EN, 中文, BM
 // Categories: Sentiment Analysis, Electoral Politics, Party Watch, Governance, PRU16
 // =============================================
