@@ -11,6 +11,42 @@
 
 const articles = [
   {
+    id: "ph-bn-shared-promises-en",
+    title: "Whose Promises Did the Unity Government Keep? Only 2 of 13 Shared by PH and BN Are Done",
+    summary: "I matched all 364 promises from Pakatan Harapan and Barisan Nasional and found 13 that both made. Only two are done on both counts. Agreement helped things start, but not finish. The last piece in the series, with the full list of matches.",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "EN",
+    category: "Governance",
+    topic: "Governance · Coalition government",
+    url: "articles/ph-bn-shared-promises.html",
+    featured: false
+  },
+  {
+    id: "ph-bn-shared-promises-zh",
+    title: "团结政府兑现了谁的承诺？希盟与国阵13项共同承诺，只有2项两边都算兑现",
+    summary: "把希盟和国阵的364项承诺逐一配对，找到13项两边都答应过的事，双双兑现的只有2项。共同承诺比较少被搁置，但不代表做得完。这是系列最后一篇，也附上完整配对表。",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "中文",
+    category: "Governance",
+    topic: "治理 · 联合政府",
+    url: "articles/ph-bn-shared-promises-zh.html",
+    featured: false
+  },
+  {
+    id: "ph-bn-shared-promises-bm",
+    title: "Janji Siapa yang Ditunaikan Kerajaan Perpaduan? Hanya 2 daripada 13 Janji Bersama PH dan BN Selesai",
+    summary: "Saya memadankan semua 364 janji Pakatan Harapan dan Barisan Nasional, dan menemui 13 yang dijanjikan kedua-duanya. Hanya dua selesai bagi kedua-dua pihak. Persetujuan membantu sesuatu bermula, tetapi tidak menjamin ia siap. Tulisan terakhir siri ini, dengan senarai padanan penuh.",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "BM",
+    category: "Governance",
+    topic: "Tadbir urus · Kerajaan campuran",
+    url: "articles/ph-bn-shared-promises-bm.html",
+    featured: false
+  },
+  {
     id: "barisan-nasional-manifesto-review-en",
     title: "Did Barisan Nasional Keep Its 2022 Promises? 12 of 107 Delivered, and All Three Expired Deadlines Missed",
     summary: "Barisan Nasional put amounts and dates in its manifesto, so it is easier to see what was missed: 12 of 107 promises delivered, and all three expired deadlines missed. BN ministers ran higher education for four years, yet none of the 11 promises tied to that ministry is marked fulfilled.",
