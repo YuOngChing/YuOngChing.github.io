@@ -13,7 +13,7 @@ const articles = [
   {
     id: "anwar-government-four-years-reform-en",
     title: "Four Years of Reform under Anwar: Parliament Passed It. When Did It Take Effect?",
-    summary: "Nine reforms, measured from the Dewan Rakyat vote to the day they took effect: 82 days for the fastest, 842 for the slowest, and two still waiting. This piece looks at where each got stuck, what has changed since, and what Barisan Nasional's announced exit means for the reforms left over.",
+    summary: "Nine reforms, measured from the Dewan Rakyat vote to the day they took effect: 82 days for the fastest, 842 for the slowest, and two still waiting. This piece looks at where each got stuck, what has changed since, and what the year-end dispute over Barisan Nasional's place in government means for the reforms left over.",
     date: "2026-12-31",
     dateDisplay: "31 Dec 2026",
     lang: "EN",
@@ -25,7 +25,7 @@ const articles = [
   {
     id: "anwar-government-four-years-reform-zh",
     title: "安华政府四年改革：国会通过了，多久才真正生效？",
-    summary: "九项制度改革，从下议院通过到生效，最快82天，最慢842天，海外子女公民权和政府采购法到年底还没有生效。本文追踪每一项停在哪里、有没有成效，以及国阵宣布退出政府后，未完成的改革会面对什么。",
+    summary: "九项制度改革，从下议院通过到生效，最快82天，最慢842天，海外子女公民权和政府采购法到年底还没有生效。本文追踪每一项停在哪里、有没有成效，以及年底的国阵去留风波，对未完成的改革有什么影响。",
     date: "2026-12-31",
     dateDisplay: "31 Dec 2026",
     lang: "中文",
@@ -37,7 +37,7 @@ const articles = [
   {
     id: "anwar-government-four-years-reform-bm",
     title: "Empat Tahun Reformasi Kerajaan Anwar: Parlimen Sudah Lulus, Bila Berkuat Kuasa?",
-    summary: "Sembilan reformasi, dikira dari undian Dewan Rakyat hingga hari ia berkuat kuasa: 82 hari bagi yang terpantas, 842 bagi yang paling lama, dan dua masih menunggu. Tulisan ini melihat di mana setiap satu tersekat, apa yang sudah berubah, dan kesan pengumuman Barisan Nasional untuk keluar daripada kerajaan.",
+    summary: "Sembilan reformasi, dikira dari undian Dewan Rakyat hingga hari ia berkuat kuasa: 82 hari bagi yang terpantas, 842 bagi yang paling lama, dan dua masih menunggu. Tulisan ini melihat di mana setiap satu tersekat, apa yang sudah berubah, dan kesan pertikaian akhir tahun tentang kedudukan Barisan Nasional dalam kerajaan.",
     date: "2026-12-31",
     dateDisplay: "31 Dec 2026",
     lang: "BM",
