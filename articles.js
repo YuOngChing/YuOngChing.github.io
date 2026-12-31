@@ -11,6 +11,42 @@
 
 const articles = [
   {
+    id: "barisan-nasional-manifesto-review-en",
+    title: "Did Barisan Nasional Keep Its 2022 Promises? 12 of 107 Delivered, and All Three Expired Deadlines Missed",
+    summary: "Barisan Nasional put amounts and dates in its manifesto, so it is easier to see what was missed: 12 of 107 promises delivered, and all three expired deadlines missed. BN ministers ran higher education for four years, yet none of the 11 promises tied to that ministry is marked fulfilled.",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "EN",
+    category: "Governance",
+    topic: "Governance · Manifesto",
+    url: "articles/barisan-nasional-manifesto-review.html",
+    featured: false
+  },
+  {
+    id: "barisan-nasional-manifesto-review-zh",
+    title: "国阵2022年竞选承诺兑现了多少？107项兑现12项，到期的三项都没有完全做到",
+    summary: "国阵的宣言写了金额和期限，所以看得出哪里没有做到：107项兑现12项，到期的三项都没有完全达标。国阵部长掌管高教部四年，跟这个部门有关的11项承诺，没有一项被评为已兑现。",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "中文",
+    category: "Governance",
+    topic: "治理 · 竞选宣言",
+    url: "articles/barisan-nasional-manifesto-review-zh.html",
+    featured: false
+  },
+  {
+    id: "barisan-nasional-manifesto-review-bm",
+    title: "Adakah Barisan Nasional Menunaikan Janji 2022? 12 daripada 107 Selesai, Ketiga-tiga Tarikh Akhir Terlepas",
+    summary: "Barisan Nasional meletakkan jumlah dan tarikh dalam manifestonya, jadi lebih mudah melihat apa yang terlepas: 12 daripada 107 janji ditunaikan, dan ketiga-tiga tarikh akhir yang sudah tiba tidak dipenuhi sepenuhnya. Menteri BN menerajui pendidikan tinggi selama empat tahun, tetapi tiada satu pun daripada 11 janji berkaitan kementerian itu ditanda selesai.",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "BM",
+    category: "Governance",
+    topic: "Tadbir urus · Manifesto",
+    url: "articles/barisan-nasional-manifesto-review-bm.html",
+    featured: false
+  },
+  {
     id: "pakatan-harapan-manifesto-review-en",
     title: "Did Pakatan Harapan Keep Its 2022 Promises? 42 of 257 Delivered, Almost None with a Deadline",
     summary: "An independent tracker says Pakatan Harapan has delivered 42 of 257 promises. Going back to the raw data, I found only four came with a deadline, which is why none is marked as broken. A look behind the number: promises half kept, one kept and then undone, and the limits on power still waiting.",
