@@ -11,6 +11,42 @@
 
 const articles = [
   {
+    id: "malaysia-parliament-2026-review-en",
+    title: "What Malaysia's Parliament Passed in 2026: 30 Bills, and a Reform Two Votes Short",
+    summary: "The Dewan Rakyat sat for 69 days and passed 30 bills, nearly half of them within three days of first reading. The prime minister's term limit fell two votes short. This review has the full list with dates, and what was left unfinished.",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "EN",
+    category: "Governance",
+    topic: "Governance · Parliament",
+    url: "articles/malaysia-parliament-2026-review.html",
+    featured: false
+  },
+  {
+    id: "malaysia-parliament-2026-review-zh",
+    title: "2026年，马来西亚国会通过了什么？30项法案，和一项只差两票的改革",
+    summary: "下议院全年开会69天，通过30项法案，其中近半数在一读后三天内通过；首相任期限制却以两票之差失败。本文整理30项法案的完整名单和日期，也看哪些改革还没有完成。",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "中文",
+    category: "Governance",
+    topic: "治理 · 国会",
+    url: "articles/malaysia-parliament-2026-review-zh.html",
+    featured: false
+  },
+  {
+    id: "malaysia-parliament-2026-review-bm",
+    title: "Apa yang Diluluskan Parlimen Malaysia pada 2026: 30 RUU dan Reformasi yang Kurang Dua Undi",
+    summary: "Dewan Rakyat bersidang 69 hari dan meluluskan 30 RUU, hampir separuh daripadanya dalam tiga hari selepas bacaan kali pertama. Had tempoh jawatan Perdana Menteri pula gagal dengan kekurangan dua undi. Tulisan ini memuatkan senarai penuh berserta tarikh, dan reformasi yang belum selesai.",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "BM",
+    category: "Governance",
+    topic: "Tadbir urus · Parlimen",
+    url: "articles/malaysia-parliament-2026-review-bm.html",
+    featured: false
+  },
+  {
     id: "mysiren-early-warning-en",
     title: "MySiren Works. Who Presses the Button? A Warning Only Saves Lives If It Leads to Action",
     summary: "MySiren passed its nationwide test on 29 November. Two days later, flash floods hit Shah Alam and Klang and no alert went out. The phone system is ready; the rules on who sends an alert, when, and what people should do next are still catching up. This piece looks at the RM235 million cost, the landslide warning gap raised in Parliament, what Singapore, Japan, China and South Korea have learned, and the questions Parliament can ask.",
