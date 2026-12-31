@@ -11,6 +11,42 @@
 
 const articles = [
   {
+    id: "pakatan-harapan-manifesto-review-en",
+    title: "Did Pakatan Harapan Keep Its 2022 Promises? 42 of 257 Delivered, Almost None with a Deadline",
+    summary: "An independent tracker says Pakatan Harapan has delivered 42 of 257 promises. Going back to the raw data, I found only four came with a deadline, which is why none is marked as broken. A look behind the number: promises half kept, one kept and then undone, and the limits on power still waiting.",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "EN",
+    category: "Governance",
+    topic: "Governance · Manifesto",
+    url: "articles/pakatan-harapan-manifesto-review.html",
+    featured: false
+  },
+  {
+    id: "pakatan-harapan-manifesto-review-zh",
+    title: "希盟2022年竞选承诺兑现了多少？257项兑现42项，几乎全部没有期限",
+    summary: "第三方数据库显示，希盟257项承诺兑现了42项。本文重算原始资料后发现，只有4项承诺写明期限，所以没有一项被判为“未兑现”。这篇文章看数字背后：哪些承诺只做了一半，哪些兑现后又改变，哪些限制权力的改革还没有动。",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "中文",
+    category: "Governance",
+    topic: "治理 · 竞选宣言",
+    url: "articles/pakatan-harapan-manifesto-review-zh.html",
+    featured: false
+  },
+  {
+    id: "pakatan-harapan-manifesto-review-bm",
+    title: "Adakah Pakatan Harapan Menunaikan Janji 2022? 42 daripada 257 Selesai, Hampir Semua Tiada Tarikh Akhir",
+    summary: "Penjejak bebas mendapati Pakatan Harapan menunaikan 42 daripada 257 janji. Apabila data asal disemak, hanya empat janji ada tarikh akhir, dan sebab itulah tiada satu pun ditanda gagal. Tulisan ini melihat di sebalik angka: janji yang separuh ditunaikan, janji yang ditunaikan kemudian berubah, dan had kuasa yang masih menunggu.",
+    date: "2026-12-31",
+    dateDisplay: "31 Dec 2026",
+    lang: "BM",
+    category: "Governance",
+    topic: "Tadbir urus · Manifesto",
+    url: "articles/pakatan-harapan-manifesto-review-bm.html",
+    featured: false
+  },
+  {
     id: "anwar-government-four-years-reform-en",
     title: "Four Years of Reform under Anwar: Parliament Passed It. When Did It Take Effect?",
     summary: "Nine reforms, measured from the Dewan Rakyat vote to the day they took effect: 82 days for the fastest, 842 for the slowest, and two still waiting. This piece looks at where each got stuck, what has changed since, and what the year-end dispute over Barisan Nasional's place in government means for the reforms left over.",
